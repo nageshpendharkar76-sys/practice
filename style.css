@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+@font-face {
+  font-family: blackone;
+  src: url(c:\Users\NAGESH\Downloads\Black_Ops_One,Roboto_Mono\Roboto_Mono\RobotoMono-VariableFont_wght.ttf);
+}
+@font-face {
+  font-family: robo;
+  src: url(fonts/RobotoMono-VariableFont_wght.ttf);
+}
+/* nav bar styeling */
+.nav_bar {
+  background-color: #000000;
+  color: rgb(220, 213, 213);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 70px;
+}
+
+.nav_bar a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+}
+
+/* bosy styleing */
+.main_section {
+  height: 600px;
+  margin: 0;
+  background: linear-gradient(to right, #00c6ff, #ff6b6b);
+}
+.box1 {
+  width: 550px;
+  margin-left: 100px;
+  padding: 40px;
+  padding-top: 150px;
+}
+.container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.welcome {
+  font-size: 70px;
+  font-family: robo;
+}
+.nagesh {
+  font-size: 70px;
+  font-family: blackone;
+}
+.para {
+  font-size: 20px;
+  font-weight: 400;
+}
+.card {
+  width: 100%;
+  height: 400px;
+  padding: 0px 10px 0px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.card1 {
+  border: 2px solid black;
+  width: 307px;
+}
+.card2 {
+  border: 2px solid black;
+  width: 307px;
+}
+.footer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #3f83c3;
+}
+
+.pa{
+  font-size: 90px;
+}
